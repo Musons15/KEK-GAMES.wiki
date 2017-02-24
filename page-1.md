@@ -1,3 +1,6 @@
 Welcome to the KEK-GAMES wiki!
 
 pagina 1
+
+pulsa para ir pagina 2
+https://github.com/Musons15/KEK-GAMES.wiki.git
