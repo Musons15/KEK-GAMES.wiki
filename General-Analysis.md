@@ -4,7 +4,7 @@
 
 **GENERE & MARKET POSITIONING**
 
-
+![](http://i.neoseeker.com/p/Games/Dreamcast/Arcade/gigawing_image5.jpg)
 
 **TECHNICAL PROFILE**
 
