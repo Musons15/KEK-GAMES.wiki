@@ -40,12 +40,12 @@ _Gerard Donat_
 _Sergi Musons_
 
 *  -Management
-*  -GitHub: [Musons15](https://github.com/gerard4donat)
+*  -GitHub: [Musons15](https://github.com/musons15)
 
 _Sergi da Pena_
 
 *  -QA
-*  -GitHub: [Sergidapena](https://github.com/gerard4donat)
+*  -GitHub: [Sergidapena](https://github.com/sergidapena)
 
 **INDEX**
 
