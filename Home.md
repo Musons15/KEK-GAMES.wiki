@@ -4,7 +4,7 @@
 
 
 ![Raiden](http://arcademarquee.com/wp-content/uploads/2015/02/raiden_marquee.jpg)
-> Raiden.
+> _Raiden_
 
 **GAME DESCRIPTION**
 
@@ -15,7 +15,7 @@ After defeating the Stage 8 boss, the mission is completed, and player receives 
 In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival.
 
 ![Gameplay pic](https://lh3.ggpht.com/lobWVaDIcKUetVuAq7BL14WV1Ja0rjo7N7DOqq08Bl-WjntJYQg-_qnbso6V7RsjwS4=h900)
-> Gameplay picture
+> _Gameplay picture_
 
 
 
@@ -49,6 +49,11 @@ _Sergi da Pena's Github account and responsability_
 
 **INDEX**
 
+1. [Art](https://github.com/Musons15/KEK-GAMES/wiki/Art)
+1. [Audio](https://github.com/Musons15/KEK-GAMES/wiki/Audio)
+1. [Design](https://github.com/Musons15/KEK-GAMES/wiki/Design)
+1. [General Analysis](https://github.com/Musons15/KEK-GAMES/wiki/General-Analysis)
+1. [UI](https://github.com/Musons15/KEK-GAMES/wiki/UI)
 
 
 
