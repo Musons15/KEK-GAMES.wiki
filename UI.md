@@ -1,12 +1,25 @@
 You cand find the UI imatges in our repository.   
 
+[UI Images](https://github.com/Musons15/KEK-GAMES/tree/master/UI%20Images)    
+
 This is the starting screen. Entering a coin allows you one game.   
 
-If the user don't enter a coin will start the game demonstration to show how the game looks like.  
+![Main Menu](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Intro.png).    
 
-After complating a stage this panel with the score appears.   
+If the user don't enter a coin will start the game demonstration to show how the game looks like.   
+In this image we can see how the second player looks like.   
 
-This is the ingame information.   
+![Multiplayer Demo](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Demo.png).       
 
-Game over screen. This screen appears when the user loses all the lives.   
+After complating a stage this panel with the score appears.    
+   
+![Stage Clear](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Stage%20Clear.png).           
+
+This is the ingame information.    
+
+![Ingame Information](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Game%20Info.png).              
+
+Game over screen. This screen appears when the user loses all the lives.    
+
+![Game Over](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Game%20Over.png).                
 
