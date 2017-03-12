@@ -25,4 +25,8 @@ Game over screen. This screen appears when the user loses all the lives.
 
 After the game over this screen appears.    
 
-![Game Over](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Continue.png).                 
+![Game Over](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Continue.png).   
+
+Screen where the scores are displayed.   
+
+![Hall of Aces](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/High%20Score.png).                  
