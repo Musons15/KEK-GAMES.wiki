@@ -64,7 +64,7 @@ Shots missiles that, if hit an enemy, deal damage in a small area.
 
 - Level 3: Shots four missiles, two on the front and two in the back.
 
-** Heat Missile:**
+** Heat Missile: **
 
 Shots missiles that target enemies nearby. 
 
