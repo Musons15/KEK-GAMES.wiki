@@ -19,6 +19,9 @@
 * Control : 8-way joystick
 * Buttons : 2
 
+![](https://r.mprd.se/MAME/cabinets/raiden.png)
+> Arcade riden machine
+
 **HISTORY**
 
   **creators**
