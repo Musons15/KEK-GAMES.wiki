@@ -12,7 +12,7 @@ Raiden is a 1990 scrolling shooter arcade game that was developed by Seibu Kaiha
 
 After defeating the Stage 8 boss, the mission is completed, and player receives 1 million points for each completed loop. Afterwards, it will start back to Stage 1.
 
-In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival.
+Plot: In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival.
 
 ![Gameplay pic](https://lh3.ggpht.com/lobWVaDIcKUetVuAq7BL14WV1Ja0rjo7N7DOqq08Bl-WjntJYQg-_qnbso6V7RsjwS4=h900)
 > _Gameplay picture_
