@@ -12,10 +12,9 @@ If the player is hit by a bullet or by an enemy spaceship, he will lose one live
 
 The different types of enemies spawn in the edges of the screen. The difficulty of the game increases really quick. When you have been progressing in the game for two minutes, is not strange to see more than 6 enemies in the screen shooting at you at the same time. This is one of the difficulties of the game. The number of the enemies increases rapidly, however the speed of the spaceship cannot be upgraded. 
 
-The player has a main weapon, and bombs. Bullets from main weapon are infinite. On the other hand, bombs are limited. The game starts with 3 bombs, but player can get more from enemies to a maximum of 7. Furthermore, he has a secondary weapon that is activated automatically while shooting the main weapon. However, the player starts without this secondary weapon. Main and secondary weapon can be upgraded by picking up Power Ups (explained in analysis of each level). However, the speed of the space-ship cannot be upgraded.
+The player has a main weapon and bombs. Bullets from main weapon are infinite. On the other hand, bombs are limited. The game starts with 3 bombs, but player can get more from enemies to a maximum of 7. Furthermore, he has a secondary weapon that is activated automatically while shooting the main weapon. However, the player starts without this secondary weapon. Main and secondary weapon can be upgraded by picking up Power Ups (explained in analysis of each level). However, the speed of the space-ship cannot be upgraded.
 
 When throwing a bomb and after a three seconds delay, an explosion takes places for four seconds and destroys all enemy bullets that are in its ratio. It also deals a huge amount of damage to the enemy units. The player cannot shoot the second bomb until the first explosions is over. 
-
 
 
 ## Analysis of each level 
