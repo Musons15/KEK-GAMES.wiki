@@ -1,6 +1,6 @@
 # Design
 
-## Narrative Structure
+## _Narrative Structure_
 
 Plot of the game: In the year 2090 Earth has become the target of aliens known as the Cranassians. The World Alliance Military builds a new weapon, called Raiden Supersonic Attack Fighter, to fight the invasion of the aliens. The player drives and controls the space-ship, as dodges bullets from tons of enemies, and saves the world from the alien invasion. In the first half of the game, the space-ship fights with the aliens in Earth. From level six and on, it fights with them in the space. 
 
