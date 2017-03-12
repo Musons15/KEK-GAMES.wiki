@@ -4,6 +4,20 @@
 
 Plot of the game: In the year 2090 Earth has become the target of aliens known as the Cranassians. The World Alliance Military builds a new weapon, called Raiden Supersonic Attack Fighter, to fight the invasion of the aliens. The player drives and controls the spaceship, as dodges bullets from tons of enemies, and saves the world from the alien invasion. In the first half of the game, the spaceship fights with the aliens in Earth. From level six and on, it fights with them in the space. 
 
+### Gameplay
+
+The player can move in all directions. He can move the space-ship through all the map that is in sight. If he moves through a lateral edge, the camera will show a bit more of the map. Anyway, the player cannot accelerate the speed of the scrolling.
+
+If the player is hit by a bullet or by an enemy spaceship, he will lose one live. The player starts with three lives. The player can get an extra life if he gets a Life Up. If all the lives are gone, the game will be over. The objective of the game is to complete the 8 levels, and defeat the final boss. However, the game is end-less. When the player finishes the eight levels, he gets one million points. After that, the game goes back to level one, and starts again. Each time the loop is completed, the enemies are faster, shot faster, and at more rapid rate.  
+
+The different types of enemies spawn in the edges of the screen. The difficulty of the game increases really quick. When you have been progressing in the game for two minutes, is not strange to see more than 6 enemies in the screen shooting at you at the same time. This is one of the difficulties of the game. The number of the enemies increases rapidly, however the speed of the spaceship cannot be upgraded. 
+
+The player has a main weapon, and bombs. Bullets from main weapon are infinite. On the other hand, bombs are limited. The game starts with 3 bombs, but player can get more from enemies to a maximum of 7. Furthermore, he has a secondary weapon that is activated automatically while shooting the main weapon. However, the player starts without this secondary weapon. Main and secondary weapon can be upgraded by picking up Power Ups (explained in analysis of each level). However, the speed of the space-ship cannot be upgraded.
+
+When throwing a bomb and after a three seconds delay, an explosion takes places for four seconds and destroys all enemy bullets that are in its ratio. It also deals a huge amount of damage to the enemy units. The player cannot shoot the second bomb until the first explosions is over. 
+
+
+
 ## Analysis of each level 
 
 ### Power Ups 
@@ -91,20 +105,6 @@ Extremely rare power-up. When an enemy dies, can drop a Perfect Power Up. It is 
 - Fairy: Gives 10.000 points when picked up. 
 
 - Life Up: Gives one extra live. It’s represented by a green square. 
-
-### Enemies 
-
-### Gameplay
-
-The player can move in all directions. He can move the space-ship through all the map that is in sight. If he moves through a lateral edge, the camera will show a bit more of the map. Anyway, the player cannot accelerate the speed of the scrolling.
-
-If the player is hit by a bullet or by an enemy spaceship, he will lose one live. The player starts with three lives. The player can get an extra life if he gets a Life Up. If all the lives are gone, the game will be over. The objective of the game is to complete the 8 levels, and defeat the final boss. However, the game is end-less. When the player finishes the eight levels, he gets one million points. After that, the game goes back to level one, and starts again. Each time the loop is completed, the enemies are faster, shot faster, and at more rapid rate.  
-
-The different types of enemies spawn in the edges of the screen. The difficulty of the game increases really quick. When you have been progressing in the game for two minutes, is not strange to see more than 6 enemies in the screen shooting at you at the same time. This is one of the difficulties of the game. The number of the enemies increases rapidly, however the speed of the spaceship cannot be upgraded. 
-
-The player has a main weapon, and bombs. Bullets from main weapon are infinite. On the other hand, bombs are limited. The game starts with 3 bombs, but player can get more from enemies to a maximum of 7. Furthermore, he has a secondary weapon that is activated automatically while shooting the main weapon. However, the player starts without this secondary weapon. Main and secondary weapon can be upgraded by picking up Power Ups (explained in analysis of each level). However, the speed of the space-ship cannot be upgraded.
-
-When throwing a bomb and after a three seconds delay, an explosion takes places for four seconds and destroys all enemy bullets that are in its ratio. It also deals a huge amount of damage to the enemy units. The player cannot shoot the second bomb until the first explosions is over. 
 
 
 ### Controls
