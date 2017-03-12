@@ -111,4 +111,4 @@ When throwing a bomb and after a three seconds delay, an explosion takes places 
 
 Raiden can be a two player’s game. It needs one eight-way joystick and three buttons for each player. The eight-way joystick moves the spaceship. The red button shots the main weapon, the blue one throws a bomb, and the white one starts the game. 
 
-https://r.mprd.se/MAME/cabinets/raiden.png
+![Controls](https://r.mprd.se/MAME/cabinets/raiden.png)
