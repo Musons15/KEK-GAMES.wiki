@@ -1,4 +1,4 @@
-You cand find the UI imatges in our repository.   
+You cand find the UI images in our repository.   
 
 [UI Images](https://github.com/Musons15/KEK-GAMES/tree/master/UI%20Images)    
 
