@@ -1,6 +1,6 @@
 In the following link you can find the folder with all the sound effects and music, sound effects in wav format and music in ogg.
 
-https://github.com/Musons15/KEK-GAMES/tree/master/Soundtrack
+[Raiden Soundtrack](https://github.com/Musons15/KEK-GAMES/tree/master/Soundtrack)
 
 
 Listed below are the names of the files in the folder linked above with the name of the song or the name of the sound, the ones with "", means that we are not 100% sure that it is the correct sound:
