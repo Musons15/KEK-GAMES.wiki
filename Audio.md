@@ -13,3 +13,10 @@ Raiden - Go to Blazes! (Boss)
 Raiden - Intermission (Round Clear)   
 Raiden - Continue   
 Raiden - Name Registration   
+
+In the following link you can find the folder with the sound effects in wav.    
+
+[Raiden Soundeffects]()    
+
+Listed below are thhe names of the effects and the event that triggers them.    
+
