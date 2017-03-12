@@ -18,6 +18,6 @@ Main weapon can be upgraded up to 7 times, so there are 8 levels.
 
 The basic shot consists of two bullets graphically, but it is considered as one mechanically. 
 
--Level 2: The space-ship shoots two parallel basics shots at a time. (Four graphically).
-
--Level 3: The space-ship shoots three shots at a time, in an arc shape. (Six graphically). 
+- Level 2: The space-ship shoots two parallel basics shots at a time. (Four graphically).
+ 
+- Level 3: The space-ship shoots three shots at a time, in an arc shape. (Six graphically). 
