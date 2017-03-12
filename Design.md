@@ -8,6 +8,8 @@ Plot of the game: In the year 2090 Earth has become the target of aliens known a
 
 ### Power Ups 
 
+Some enemies drop power-ups. These power-ups will roam through the screen for one minute. There are two different types: Main weapon power ups and missile power ups. 
+
 #### Main Weapon
 
 Main weapon ammo can be Vulcan Shot or Laser Shot. Picking up a power up will: switch your ammo (in case the type picked up is the opposite one), or level up the weapon (in case it’s the same type that the player has in that moment). Switching ammo keeps the level from the weapon. The power up type changes upon time, changing its symbol. Vulcan Shot, is a red square and Laser Shot is a blue one. If the player does not pick it up, it will disappear in one minute. 
@@ -74,6 +76,9 @@ Shots missiles that target enemies nearby.
 
 - Level 3: Shots four targeted missiles that deal more damage. 
 
+#### SPECIAL POWER UP
+
+Extremely rare power-up. When an enemy dies, can drop a Special Power Up. It is symbolized by a 'P' and it will roam through the screen, like the others. If the player picks it up, his current weapon will be upgraded to its maximum. 
 ### Items
 
 ### Enemies 
