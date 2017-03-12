@@ -82,6 +82,16 @@ Extremely rare power-up. When an enemy dies, can drop a Perfect Power Up. It is 
 
 ### Items
 
+- Dragon: Gives 3.000 points when picked up.
+
+- Bomb: Adds a bomb to the stock. It’s represented by a symbol with a B in it. 
+
+- Medal: Gives 300 points when picked up.
+
+- Fairy: Gives 10.000 points when picked up. 
+
+- Life Up: Gives one extra live. It’s represented by a green square. 
+
 ### Enemies 
 
 ### Gameplay
