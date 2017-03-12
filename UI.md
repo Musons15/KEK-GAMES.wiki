@@ -1,6 +1,10 @@
-You cand find the UI images in our repository.   
+You cand find the UI images in our repository.      
 
-[UI Images](https://github.com/Musons15/KEK-GAMES/tree/master/UI%20Images)    
+[UI Images](https://github.com/Musons15/KEK-GAMES/tree/master/UI%20Images)  
+
+Inside this folder are the UI Sprites used in the game.   
+
+[UI Sprites](https://github.com/Musons15/KEK-GAMES/tree/master/UI%20Images/UI%20Sprites)     
 
 This is the starting screen. Entering a coin allows you one game.   
 
