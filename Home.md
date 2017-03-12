@@ -21,28 +21,28 @@ In the year 2090, Earth has suddenly become the target of deranged aliens known 
 
 **MEMBERS**
 
-_Pablo Tizon's Github account and responsability_
+_Pablo Tizon_
 
 *  -Art/Design
 *  -GitHub: [PabloTizon](https://github.com/PabloTizon)
 
-_Sebi Lopez's Github account and responsability_
+_Sebastià López_
 
 *  -Code
 *  -GitHub: [Sebi8](https://github.com/Sebi8)
 
-_Gerard Donat's Github account and responsability_
+_Gerard Donat_
 
 *  Code
 *  GitHub: [gerard4donat](https://github.com/gerard4donat).
 
 
-_Sergi Musons's Github account and responsability_
+_Sergi Musons_
 
 *  -Management
 *  -GitHub: [Musons15](https://github.com/gerard4donat)
 
-_Sergi da Pena's Github account and responsability_
+_Sergi da Pena_
 
 *  -QA
 *  -GitHub: [Sergidapena](https://github.com/gerard4donat)
