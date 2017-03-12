@@ -23,6 +23,6 @@ Game over screen. This screen appears when the user loses all the lives.
 
 ![Game Over](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Game%20Over.png).  
 
-After the game over if you still have credits this screen appears.    
+After the game over this screen appears.    
 
 ![Game Over](https://github.com/Musons15/KEK-GAMES/blob/master/UI%20Images/Continue.png).                 
