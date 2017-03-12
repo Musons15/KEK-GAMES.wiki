@@ -10,7 +10,7 @@ Plot of the game: In the year 2090 Earth has become the target of aliens known a
 
 #### Main Weapon
 
-Main weapon ammo can be Vulcan Shot or Laser Shot. Picking up a power up will: switch your ammo (in case the type picked up is the opposite one), or level up the weapon (in case it’s the same type that the player has in that moment). Switching ammo keeps the level from the weapon. 
+Main weapon ammo can be Vulcan Shot or Laser Shot. Picking up a power up will: switch your ammo (in case the type picked up is the opposite one), or level up the weapon (in case it’s the same type that the player has in that moment). Switching ammo keeps the level from the weapon. The power up type changes upon time, changing its symbol. Vulcan Shot, is a red square and Laser Shot is a blue one. If the player does not pick it up, it will disappear in one minute. 
 
 Main weapon can be upgraded up to 7 times, so there are 8 levels. 
 
@@ -51,6 +51,28 @@ The basic shot consists of two lasers. They go one after the other. So it become
 - Level 8: The space-ship shoots a huge laser that deals great damage. 
 
 #### Missiles 
+
+There are two types of missiles and can be upgraded up to 3 times. The player starts without missiles. They are shot automatically with the main weapon. They have a cool down of 4 seconds approximately. The type of the power up changes upon time. The Normal Missile is represented by a yellow ‘M’, and the Heat Missile is represented by a green ‘H’. As it happens with the Main Weapon, you can switch between the missiles by picking up a power up of the opposite type that you have in that moment. When you switch missiles, you keep the level from the one you had. If the player does not pick the power up, it will disappear in one minute. 
+
+**Normal Missile:**
+
+Shots missiles that, if hit an enemy, deal damage in a small area. 
+
+- Level 1: Shots two missiles in parallel. 
+
+- Level 2: Shots three missiles, one on the front and two in the back. 
+
+- Level 3: Shots four missiles, two on the front and two in the back.
+
+** Heat Missile:**
+
+Shots missiles that target enemies nearby. 
+
+- Level 1: Shots two targeted missiles.
+
+- Level 2: Shots four targeted missiles.
+
+- Level 3: Shots four targeted missiles that deal more damage. 
 
 ### Items
 
