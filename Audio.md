@@ -20,3 +20,10 @@ In the following link you can find the folder with the sound effects in wav.
 
 Listed below are thhe names of the effects and the event that triggers them.    
 
+Shot- Pressing the shot button.   
+Explosion 01- Killing weak enemys.   
+Explosion 02- Killing strong enemys.   
+Explosion 03- Killing a Boss.   
+Sound 01- Getting a medal.   
+Sound 02- Upgrading weapon.      
+
