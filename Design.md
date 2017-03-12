@@ -76,9 +76,10 @@ Shots missiles that target enemies nearby.
 
 - Level 3: Shots four targeted missiles that deal more damage. 
 
-#### SPECIAL POWER UP
+#### PERFECT POWER UP
 
-Extremely rare power-up. When an enemy dies, can drop a Special Power Up. It is symbolized by a 'P' and it will roam through the screen, like the others. If the player picks it up, his current weapon will be upgraded to its maximum. 
+Extremely rare power-up. When an enemy dies, can drop a Perfect Power Up. It is symbolized by a 'P' and it will roam through the screen, like the others. If the player picks it up, his current weapon will be upgraded to its maximum. 
+
 ### Items
 
 ### Enemies 
